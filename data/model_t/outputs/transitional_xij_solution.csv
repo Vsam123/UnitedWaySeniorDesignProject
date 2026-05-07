@@ -1,0 +1,14 @@
+origin_county,destination_county,families_moved,distance,gamma,transportation_cost
+Cherokee,Cherokee,229.0,0.0,2.0,19.95
+Clayton,Clayton,203.0,0.0,2.0,19.95
+Cobb,Cobb,96.43154499355457,0.0,2.0,19.95
+Coweta,Coweta,12.408769036176492,0.0,2.0,19.95
+DeKalb,Butts,15.9999999999,37.71,1.4414988151658767,67.46459999999999
+DeKalb,DeKalb,56.10062531487712,0.0,2.0,19.95
+Douglas,Douglas,24.249816613181512,0.0,2.0,19.95
+Fayette,Fayette,10.137883199490597,0.0,2.0,19.95
+Fulton,Fulton,103.64971783159187,0.0,2.0,19.95
+Gwinnett,Gwinnett,103.73082089718781,0.0,2.0,19.95
+Henry,Henry,78.85838419531215,0.0,2.0,19.95
+Paulding,Paulding,4.4606686077758635,0.0,2.0,19.95
+Rockdale,Rockdale,18.085983627891228,0.0,2.0,19.95
